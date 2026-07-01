@@ -1,0 +1,25 @@
+{
+    "candidate": {
+        "name": "John Doe",
+        "email": "john.doe@email.com",
+        "phone": "9876543210",
+        "skills": [
+            "Docker",
+            "Git",
+            "Machine Learning",
+            "Python",
+            "SQL",
+            "TensorFlow"
+        ],
+        "education": "Bachelor of Technology in Computer Science",
+        "experience": "2 years Software Engineer"
+    },
+    "confidence": {
+        "name": 0.95,
+        "email": 0.95,
+        "phone": 0.95,
+        "education": 0.95,
+        "experience": 0.8,
+        "skills": 0.9
+    }
+}

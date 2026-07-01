@@ -1,0 +1,19 @@
+John Doe
+
+Email: john.doe@email.com
+
+Phone: 9876543210
+
+Bachelor of Technology in Computer Science
+
+Skills
+
+Python
+SQL
+Machine Learning
+TensorFlow
+Git
+Docker
+
+Experience:
+Software Engineer at ABC Technologies for 2 years.
